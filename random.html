@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="random.css">
+</head>
+<body>
+
+  <div class="cc-wrapper">
+    <h2 class="cc-title">Currency Converter</h2>
+
+    <div class="cc-input-box">
+      <input type="number" id="cc-amount" placeholder="Enter amount" />
+    </div>
+
+    <div class="cc-select-row">
+      <div class="cc-currency-box">
+        <img id="cc-from-flag" />
+        <select id="cc-from-currency"></select>
+      </div>
+
+      <span class="cc-arrow">→</span>
+
+      <div class="cc-currency-box">
+        <img id="cc-to-flag" />
+        <select id="cc-to-currency"></select>
+      </div>
+    </div>
+
+    <button id="cc-convert-btn">Convert</button>
+
+    <div class="cc-result">
+      <p id="cc-rate"></p>
+      <h3 id="cc-output"></h3>
+    </div>
+  </div>
+
+  <script src="random.js"></script>
+</body>
+</html>
